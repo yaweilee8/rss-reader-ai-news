@@ -4,6 +4,7 @@
   "description": "",
   "main": "app.js",
   "scripts": {
+    "build:news": "node scripts/build-news-data.js",
     "test": "playwright test",
     "test:ui": "playwright test --ui",
     "serve": "node scripts/serve.js"

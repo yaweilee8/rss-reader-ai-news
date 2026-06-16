@@ -7,16 +7,16 @@ const feeds = [
     defaultCategory: "大模型"
   },
   {
-    id: "anthropic",
-    name: "Anthropic News",
-    url: "https://www.anthropic.com/news/rss.xml",
-    type: "official",
-    defaultCategory: "大模型"
+    id: "mit-tr",
+    name: "MIT Tech Review AI",
+    url: "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    type: "media",
+    defaultCategory: "研究论文"
   },
   {
     id: "deepmind",
     name: "Google DeepMind",
-    url: "https://deepmind.google/discover/blog/rss.xml",
+    url: "https://deepmind.google/blog/rss.xml",
     type: "official",
     defaultCategory: "研究论文"
   },
@@ -28,9 +28,9 @@ const feeds = [
     defaultCategory: "AI 产品"
   },
   {
-    id: "the-verge",
-    name: "The Verge AI",
-    url: "https://www.theverge.com/ai-artificial-intelligence/rss/index.xml",
+    id: "wired-ai",
+    name: "WIRED AI",
+    url: "https://www.wired.com/feed/tag/ai/latest/rss",
     type: "media",
     defaultCategory: "AI 产品"
   },
@@ -158,6 +158,10 @@ function proxyTargets(url) {
   return [remoteProxy];
 }
 
+function isLocalHost() {
+  return ["localhost", "127.0.0.1"].includes(window.location.hostname);
+}
+
 async function fetchText(url) {
   let lastError;
   for (const target of proxyTargets(url)) {
@@ -173,6 +177,14 @@ async function fetchText(url) {
     }
   }
   throw lastError || new Error("Fetch failed");
+}
+
+async function fetchStaticNews() {
+  const response = await fetch(`data/news.json?v=${Date.now()}`, {
+    headers: { accept: "application/json" }
+  });
+  if (!response.ok) throw new Error(`Static news HTTP ${response.status}`);
+  return response.json();
 }
 
 function normalizeLink(value) {
@@ -422,6 +434,25 @@ async function loadNews() {
   state.loading = true;
   state.feedStatus = feeds.map((feed) => ({ id: feed.id, name: feed.name, ok: null, count: 0 }));
   render();
+
+  try {
+    const data = await fetchStaticNews();
+    state.items = Array.isArray(data.items) ? data.items : [];
+    state.feedStatus = Array.isArray(data.feeds) ? data.feeds : state.feedStatus;
+    state.loading = false;
+    state.loadedAt = data.generatedAt ? new Date(data.generatedAt).getTime() : Date.now();
+    render();
+    return;
+  } catch (error) {
+    if (!isLocalHost()) {
+      state.feedStatus = feeds.map((feed) => ({ id: feed.id, name: feed.name, ok: false, count: 0 }));
+      state.items = [];
+      state.loading = false;
+      state.loadedAt = Date.now();
+      render();
+      return;
+    }
+  }
 
   const { start, end } = range();
   const results = [];

@@ -1,0 +1,557 @@
+{
+  "generatedAt": "2026-06-16T01:43:28.126Z",
+  "range": {
+    "start": "2026-06-09T01:43:28.126Z",
+    "end": "2026-06-16T01:43:28.126Z"
+  },
+  "feeds": [
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Tech Review AI",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "count": 20
+    },
+    {
+      "id": "wired-ai",
+      "name": "WIRED AI",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "id": "venturebeat",
+      "name": "VentureBeat AI",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.wired.com/story/anthropic-is-still-at-odds-with-the-white-house-over-claude-fable-5",
+      "title": "Anthropic Is Still at Odds With the White House Over Claude Fable 5",
+      "link": "https://www.wired.com/story/anthropic-is-still-at-odds-with-the-white-house-over-claude-fable-5/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-16T00:53:46.000Z",
+      "category": "大模型",
+      "summary": "Anthropic leaders flew to Washington, DC, to meet with White House officials on Monday. After high-level talks, they’re still split on the risk Claude Fable 5 presents."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/sundar-pichai-faces-boos-walkout-at-stanford-graduation-ceremony-over-googles-israel-ice-ties",
+      "title": "Sundar Pichai faces boos, walkout at Stanford graduation ceremony over Google’s Israel, ICE ties",
+      "link": "https://techcrunch.com/2026/06/15/sundar-pichai-faces-boos-walkout-at-stanford-graduation-ceremony-over-googles-israel-ice-ties/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T23:51:44.000Z",
+      "category": "AI 产品",
+      "summary": "AI is once again at the heart of a college graduation protest — this time for the technology's use in Google's defense contracts."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/the-us-governments-anthropic-models-ban-was-never-about-an-ai-jailbreak",
+      "title": "The US government’s Anthropic models ban was never about an AI jailbreak",
+      "link": "https://techcrunch.com/2026/06/15/the-us-governments-anthropic-models-ban-was-never-about-an-ai-jailbreak/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T21:50:21.000Z",
+      "category": "大模型",
+      "summary": "The Trump administration's decision that forced Anthropic to pull its latest cybersecurity models could be reactionary, retaliatory, or both, but the message is clear: The AI industry isn't immune from U.S. government interference."
+    },
+    {
+      "id": "https://www.wired.com/story/andrew-bosworth-meta-employees-unrest",
+      "title": "Meta CTO Andrew Bosworth Admits the Company’s AI Reorg Was ‘Atrocious’",
+      "link": "https://www.wired.com/story/andrew-bosworth-meta-employees-unrest/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-15T21:33:46.000Z",
+      "category": "AI 产品",
+      "summary": "In an internal memo seen by WIRED, Bosworth promised employees more stability, better communication, and the return of workplace perks as the company seeks to improve morale."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/06/15/1138983/why-do-south-koreans-love-ai-so-much",
+      "title": "Why do South Koreans love AI so much?",
+      "link": "https://www.technologyreview.com/2026/06/15/1138983/why-do-south-koreans-love-ai-so-much/",
+      "source": "MIT Tech Review AI",
+      "feedId": "mit-tr",
+      "publishedAt": "2026-06-15T18:46:08.000Z",
+      "category": "AI 产品",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. When I landed in Seoul after a grueling 12-hour flight from San Francisco, I walked through an unmanned immigration checkpoint, where a machine scanned my face an..."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/metas-new-ai-mode-on-facebook-pulls-from-public-info-across-its-platforms",
+      "title": "Meta’s new ‘AI Mode’ on Facebook pulls from public info across its platforms",
+      "link": "https://techcrunch.com/2026/06/15/metas-new-ai-mode-on-facebook-pulls-from-public-info-across-its-platforms/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T18:30:58.000Z",
+      "category": "AI 产品",
+      "summary": "Meta announced Monday that it's rolling out a wave of new AI features on Facebook, the latest sign of the company's effort to catch up in the AI race and keep users more engaged on the platform."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/spacex-is-public-everything-you-need-to-know-post-ipo",
+      "title": "SpaceX is public: Everything you need to know post-IPO",
+      "link": "https://techcrunch.com/2026/06/15/spacex-is-public-everything-you-need-to-know-post-ipo/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T18:30:34.000Z",
+      "category": "融资并购",
+      "summary": "TechCrunch has followed SpaceX's start, struggles, and successes from the early days. And we're here for what happens next too. This package of SpaceX IPO coverage includes who stands to win (and maybe some who won't), pre-IPO deals, and what's tucked inside its S-1 registration document."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/cybersecurity-vets-protest-dangerous-us-government-ban-on-anthropics-most-powerful-models",
+      "title": "Cybersecurity vets protest ‘dangerous’ US government ban on Anthropic’s most powerful models",
+      "link": "https://techcrunch.com/2026/06/15/cybersecurity-vets-protest-dangerous-us-government-ban-on-anthropics-most-powerful-models/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T15:29:51.000Z",
+      "category": "大模型",
+      "summary": "A group made up of dozens of cybersecurity experts urged the White House to remove export-control restrictions on Anthropic’s Fable and Mythos models, arguing that the order is going to limit the ability of cybersecurity defenders to secure their software and products."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/salesforce-acquires-ai-customer-service-platform-fin-for-3-6b",
+      "title": "Salesforce acquires AI customer service platform Fin for $3.6B",
+      "link": "https://techcrunch.com/2026/06/15/salesforce-acquires-ai-customer-service-platform-fin-for-3-6b/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T14:34:45.000Z",
+      "category": "融资并购",
+      "summary": "Salesforce says it wants to use Fin's team and technology to improve Agentforce, its existing enterprise platform that businesses can use to build custom AI agents that automate tasks."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech",
+      "title": "Sarvam becomes India’s newest AI unicorn with $234 million funding round led by HCLTech",
+      "link": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T13:46:08.000Z",
+      "category": "融资并购",
+      "summary": "Indian IT services company HCLTech is investing $150 million in the Bengaluru startup."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/ai-agents-are-becoming-employees-newcore-emerges-with-66m-to-give-them-identities",
+      "title": "As AI agents become employees, NewCore emerges with $66M to give them identities",
+      "link": "https://techcrunch.com/2026/06/15/ai-agents-are-becoming-employees-newcore-emerges-with-66m-to-give-them-identities/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T13:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "NewCore argues the next challenge in enterprise security will be managing AI agents, not people."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/a-satellite-just-learned-to-find-things-on-its-own-heres-what-that-means",
+      "title": "A satellite just learned to find things on its own — here’s what that means",
+      "link": "https://techcrunch.com/2026/06/15/a-satellite-just-learned-to-find-things-on-its-own-heres-what-that-means/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T12:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "In April, for the first time ever, an Earth observation satellite found what it was looking for, all on its own."
+    },
+    {
+      "id": "https://www.wired.com/story/meta-rank-one-computing-face-recognition-smart-glasses",
+      "title": "Meta Tapped a Pentagon Supplier to Prototype Face Recognition for Its Glasses",
+      "link": "https://www.wired.com/story/meta-rank-one-computing-face-recognition-smart-glasses/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-15T09:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "Rank One, whose board includes a former CIA deputy director and a former FBI science chief, supplied face recognition to Meta for internal development of its smart glasses app."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/15/the-ai-layoff-wave-is-becoming-a-powder-keg",
+      "title": "The AI layoff wave is becoming a powder keg",
+      "link": "https://techcrunch.com/2026/06/15/the-ai-layoff-wave-is-becoming-a-powder-keg/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-15T07:25:41.000Z",
+      "category": "AI 产品",
+      "summary": "At the very moment that tens of thousands of workers are being shown the door, a small cohort of AI insiders is becoming wealthy on a scale that's hard to comprehend."
+    },
+    {
+      "id": "https://openai.com/index/introducing-openai-partner-network",
+      "title": "Introducing the OpenAI Partner Network",
+      "link": "https://openai.com/index/introducing-openai-partner-network",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-14T17:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "OpenAI launches the Partner Network, investing $150M to help global partners accelerate enterprise AI adoption, deployment, and transformation."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/14/as-ai-companies-race-to-go-public-who-else-is-along-for-the-ride",
+      "title": "As AI companies race to go public, who else is along for the ride?",
+      "link": "https://techcrunch.com/2026/06/14/as-ai-companies-race-to-go-public-who-else-is-along-for-the-ride/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-14T16:38:09.000Z",
+      "category": "融资并购",
+      "summary": "Startups are trying to \"ride that SpaceX IPO wave.\""
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/13/as-anthropic-suspends-access-to-new-models-india-debates-its-ai-future",
+      "title": "As Anthropic suspends access to new models, India debates its AI future",
+      "link": "https://techcrunch.com/2026/06/13/as-anthropic-suspends-access-to-new-models-india-debates-its-ai-future/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-14T03:00:00.000Z",
+      "category": "大模型",
+      "summary": "Tech leaders debate whether the Anthropic episode is a wake-up call for India’s AI ambitions."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/13/meta-reportedly-moves-to-unwind-2b-manus-deal-after-beijings-demand",
+      "title": "Meta reportedly moves to unwind $2B Manus deal after Beijing’s demand",
+      "link": "https://techcrunch.com/2026/06/13/meta-reportedly-moves-to-unwind-2b-manus-deal-after-beijings-demand/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-14T00:03:49.000Z",
+      "category": "AI 产品",
+      "summary": "This is the most concrete step yet toward complying with a divestiture order Beijing issued roughly two months ago on national security grounds."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/13/kpmg-pulls-report-on-ai-usage-due-to-apparent-hallucinations",
+      "title": "KPMG pulls report on AI usage due to apparent hallucinations",
+      "link": "https://techcrunch.com/2026/06/13/kpmg-pulls-report-on-ai-usage-due-to-apparent-hallucinations/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-13T20:42:31.000Z",
+      "category": "AI 产品",
+      "summary": "Once again, AI proves to be an unreliable source of information about AI."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/13/amazon-ceo-reportedly-raised-anthropic-model-concerns-before-government-crackdown",
+      "title": "Amazon CEO reportedly raised Anthropic model concerns before government crackdown",
+      "link": "https://techcrunch.com/2026/06/13/amazon-ceo-reportedly-raised-anthropic-model-concerns-before-government-crackdown/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-13T19:11:41.000Z",
+      "category": "融资并购",
+      "summary": "Amazon CEO Andy Jassy may have been the source of security concerns that led Anthropic to cut off worldwide access to two models on Friday."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/13/openai-faces-investigation-from-state-attorneys-general",
+      "title": "OpenAI faces investigation from state attorneys general",
+      "link": "https://techcrunch.com/2026/06/13/openai-faces-investigation-from-state-attorneys-general/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-13T16:47:18.000Z",
+      "category": "AI 产品",
+      "summary": "It's not clear which states are involved, but they're asking about everything from OpenAI's ad policies to its handling of health data."
+    },
+    {
+      "id": "https://www.wired.com/story/a-court-has-ruled-that-google-is-liable-for-false-statements-generated-by-ai-overviews",
+      "title": "A Court Has Ruled That Google Is Liable for False Statements Generated by AI Overviews",
+      "link": "https://www.wired.com/story/a-court-has-ruled-that-google-is-liable-for-false-statements-generated-by-ai-overviews/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-13T09:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "The ruling holds that a company that designs, trains, operates, and manages an AI system must assume legal liability for any damages caused by the responses it generates."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/12/andrew-yang-thinks-the-next-big-startup-opportunity-is-lowering-the-cost-of-living",
+      "title": "Andrew Yang thinks the next big startup opportunity is lowering the cost of living",
+      "link": "https://techcrunch.com/2026/06/12/andrew-yang-thinks-the-next-big-startup-opportunity-is-lowering-the-cost-of-living/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-13T04:14:19.000Z",
+      "category": "AI 产品",
+      "summary": "Andrew Yang made a list of everything Americans overpay for — housing, food, wireless — and thinks the next startup gold rush is giving that money back."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/12/anthropics-safety-warnings-may-have-just-backfired-the-government-has-pulled-the-plug-on-its-most-powerful-ai",
+      "title": "Anthropic’s safety warnings may have just backfired — the government has pulled the plug on its most powerful AI",
+      "link": "https://techcrunch.com/2026/06/12/anthropics-safety-warnings-may-have-just-backfired-the-government-has-pulled-the-plug-on-its-most-powerful-ai/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-13T02:26:30.000Z",
+      "category": "政策监管",
+      "summary": "Anthropic isn't hiding its frustration. \"We disagree that the finding of a narrow potential jailbreak should be cause for recalling a commercial model deployed to hundreds of millions of people,\" the company wrote in a blog post."
+    },
+    {
+      "id": "https://www.wired.com/story/anthropic-says-us-government-ordered-it-to-shut-down-mythos-models",
+      "title": "Anthropic Says It’s Taking Claude Fable 5 Offline to Comply With US Government Order",
+      "link": "https://www.wired.com/story/anthropic-says-us-government-ordered-it-to-shut-down-mythos-models/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-13T02:26:10.000Z",
+      "category": "大模型",
+      "summary": "“The government believes it has become aware of a method of bypassing, or ‘jailbreaking’ Fable 5,” the company said in a blog post."
+    },
+    {
+      "id": "https://www.wired.com/story/meta-employees-absolutely-hate-mark-zuckerbergs-hackathon-idea",
+      "title": "Meta Employees Absolutely Hate Mark Zuckerberg’s Plan for a Companywide AI Hackathon",
+      "link": "https://www.wired.com/story/meta-employees-absolutely-hate-mark-zuckerbergs-hackathon-idea/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-12T23:45:26.000Z",
+      "category": "AI 产品",
+      "summary": "“I’m not sure that this company supports a hackathon culture anymore,” one employee posted in a forum open to the entire staff."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/12/metas-months-old-ai-unit-is-a-soul-crushing-gulag-say-the-engineers-stuck-inside-it",
+      "title": "Meta’s months-old AI unit is a soul-crushing gulag, say the engineers stuck inside it",
+      "link": "https://techcrunch.com/2026/06/12/metas-months-old-ai-unit-is-a-soul-crushing-gulag-say-the-engineers-stuck-inside-it/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-12T23:00:54.000Z",
+      "category": "AI 产品",
+      "summary": "A new report suggests the unit, which employs 6,500 people, is on the verge of revolt."
+    },
+    {
+      "id": "https://www.wired.com/story/mark-zuckerberg-meta-employee-meeting-interrupt-ai",
+      "title": "‘Tell Him He’s a Piece of Shit’: Meta’s New AI Unit Is a Total Mess",
+      "link": "https://www.wired.com/story/mark-zuckerberg-meta-employee-meeting-interrupt-ai/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-12T21:16:25.000Z",
+      "category": "AI 产品",
+      "summary": "Executives and employees alike are struggling with Meta’s chaotic AI strategy, according to sources and internal discussions reviewed by WIRED."
+    },
+    {
+      "id": "https://techcrunch.com/2026/06/12/chinese-cybercrime-operation-that-used-ai-to-scam-hundreds-of-thousands-of-victims-sued-by-google",
+      "title": "Chinese cybercrime operation that used AI to scam ‘hundreds of thousands of victims’ sued by Google",
+      "link": "https://techcrunch.com/2026/06/12/chinese-cybercrime-operation-that-used-ai-to-scam-hundreds-of-thousands-of-victims-sued-by-google/",
+      "source": "TechCrunch AI",
+      "feedId": "techcrunch",
+      "publishedAt": "2026-06-12T20:38:09.000Z",
+      "category": "AI 产品",
+      "summary": "The tech giant said a group called \"Outsider Enterprise\" used AI to scam hundreds of thousands of victims, sending 2.5 million text messages over a span of two weeks."
+    },
+    {
+      "id": "https://www.wired.com/story/china-us-data-center-opposition",
+      "title": "China Didn’t Make Americans Hate Data Centers",
+      "link": "https://www.wired.com/story/china-us-data-center-opposition/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-12T17:17:10.000Z",
+      "category": "AI 产品",
+      "summary": "GOP lawmakers, tech investors, and even OpenAI have tied the anti-data-center movement in the US to Chinese interference. Experts say it’s much more complicated than that."
+    },
+    {
+      "id": "https://openai.com/index/academy-courses-applying-ai-at-work",
+      "title": "New OpenAI Academy courses for the next era of work",
+      "link": "https://openai.com/index/academy-courses-applying-ai-at-work",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-12T10:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "OpenAI introduces three Academy courses that help people build practical AI skills, create repeatable workflows, and apply agents in everyday work."
+    },
+    {
+      "id": "https://www.wired.com/story/you-probably-wont-get-rich-off-the-spacex-ipo",
+      "title": "You Probably Won’t Get Rich Off the SpaceX IPO",
+      "link": "https://www.wired.com/story/you-probably-wont-get-rich-off-the-spacex-ipo/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-12T09:30:00.000Z",
+      "category": "融资并购",
+      "summary": "The company has set aside an unusually high number of shares for retail investors. Still, experts say, you’re just getting the crumbs."
+    },
+    {
+      "id": "https://www.wired.com/story/apple-camera-chief-thinks-ai-can-give-you-superpowers",
+      "title": "Apple’s Camera Chief Thinks AI Can Give You Superpowers",
+      "link": "https://www.wired.com/story/apple-camera-chief-thinks-ai-can-give-you-superpowers/",
+      "source": "WIRED AI",
+      "feedId": "wired-ai",
+      "publishedAt": "2026-06-12T01:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "The generative features in iOS 27’s new Photos app will add fake pixels to some of your shots, but Apple’s Jon McCormack says the company isn’t using AI “for the sake of AI.”"
+    },
+    {
+      "id": "https://openai.com/index/preply",
+      "title": "How Preply combines AI and human tutors to personalize learning",
+      "link": "https://openai.com/index/preply",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-12T00:00:00.000Z",
+      "category": "大模型",
+      "summary": "Preply uses OpenAI to launch AI-generated lesson summaries, providing personalised feedback and language learning exercises."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/06/11/1138794/google-deepmind-is-worried-about-what-happens-when-millions-of-agents-start-to-interact",
+      "title": "Google DeepMind is worried about what happens when millions of agents start to interact",
+      "link": "https://www.technologyreview.com/2026/06/11/1138794/google-deepmind-is-worried-about-what-happens-when-millions-of-agents-start-to-interact/",
+      "source": "MIT Tech Review AI",
+      "feedId": "mit-tr",
+      "publishedAt": "2026-06-11T11:00:45.000Z",
+      "category": "融资并购",
+      "summary": "Google DeepMind is funding research into the potential dangers of situations where millions of different AI agents interact with each other online. According to Rohin Shah, who directs the company’s AGI safety and alignment research, the mass-market arrival of agents that can carry out tasks without..."
+    },
+    {
+      "id": "https://openai.com/index/bbva",
+      "title": "BBVA puts AI at the core of banking with OpenAI",
+      "link": "https://openai.com/index/bbva",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-11T00:00:00.000Z",
+      "category": "大模型",
+      "summary": "Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to accelerate AI-powered banking transformation worldwide."
+    },
+    {
+      "id": "https://openai.com/index/using-codex-to-simulate-black-holes",
+      "title": "How an astrophysicist uses Codex to help simulate black holes",
+      "link": "https://openai.com/index/using-codex-to-simulate-black-holes",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-11T00:00:00.000Z",
+      "category": "研究论文",
+      "summary": "Discover how astrophysicist Chi-kwan Chan uses Codex to build black hole simulations, helping scientists study extreme physics and test Einstein’s theory of general relativity."
+    },
+    {
+      "id": "https://openai.com/index/openai-to-acquire-ona",
+      "title": "OpenAI to acquire Ona",
+      "link": "https://openai.com/index/openai-to-acquire-ona",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-11T00:00:00.000Z",
+      "category": "AI 产品",
+      "summary": "OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling long-running AI agents across enterprise workflows."
+    },
+    {
+      "id": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
+      "title": "Supporting Europe’s work in ensuring a trustworthy AI ecosystem",
+      "link": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-11T00:00:00.000Z",
+      "category": "大模型",
+      "summary": "OpenAI supports the EU Code of Practice on AI content transparency, advancing provenance standards and tools to help people understand AI-generated content."
+    },
+    {
+      "id": "https://openai.com/index/openai-on-oracle-cloud",
+      "title": "Access OpenAI models and Codex through your Oracle cloud commitment",
+      "link": "https://openai.com/index/openai-on-oracle-cloud",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-10T20:00:00.000Z",
+      "category": "大模型",
+      "summary": "Access OpenAI models and Codex through Oracle Cloud, using existing commitments to build and deploy AI with enterprise security and governance."
+    },
+    {
+      "id": "https://deepmind.google/blog/diffusiongemma-4x-faster-text-generation",
+      "title": "DiffusionGemma: 4x faster text generation",
+      "link": "https://deepmind.google/blog/diffusiongemma-4x-faster-text-generation/",
+      "source": "Google DeepMind",
+      "feedId": "deepmind",
+      "publishedAt": "2026-06-10T16:24:11.000Z",
+      "category": "研究论文",
+      "summary": "来自 Google DeepMind，归类为 研究论文。RSS 未提供摘要，建议打开原文核对详情。"
+    },
+    {
+      "id": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
+      "title": "PRC-linked influence operations are targeting AI debates in the US",
+      "link": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-10T12:00:00.000Z",
+      "category": "大模型",
+      "summary": "A new report from OpenAI details PRC-linked influence operations using AI to target U.S. tech debates, data center narratives, tariffs, and false claims about ChatGPT."
+    },
+    {
+      "id": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+      "title": "Investing in multi-agent AI safety research",
+      "link": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
+      "source": "Google DeepMind",
+      "feedId": "deepmind",
+      "publishedAt": "2026-06-10T10:21:19.000Z",
+      "category": "融资并购",
+      "summary": "Google DeepMind and partners announce a $10M funding call for multi-agent safety research."
+    },
+    {
+      "id": "https://openai.com/index/lseg",
+      "title": "From data to decisions: how LSEG is scaling trusted AI",
+      "link": "https://openai.com/index/lseg",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-10T00:00:00.000Z",
+      "category": "大模型",
+      "summary": "See how LSEG uses OpenAI to scale trusted AI across its global business, accelerating insights, shrinking release cycles, and empowering 4,000 employees."
+    },
+    {
+      "id": "https://deepmind.google/blog/fluid-natural-voice-translation-with-gemini-35-live-translate",
+      "title": "Fluid, natural voice translation with Gemini 3.5 Live Translate",
+      "link": "https://deepmind.google/blog/fluid-natural-voice-translation-with-gemini-35-live-translate/",
+      "source": "Google DeepMind",
+      "feedId": "deepmind",
+      "publishedAt": "2026-06-09T15:16:25.000Z",
+      "category": "大模型",
+      "summary": "Gemini 3.5 Live Translate brings near real-time, natural speech translation to Google AI Studio, Google Translate and Google Meet."
+    },
+    {
+      "id": "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model",
+      "title": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
+      "link": "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model/",
+      "source": "Google DeepMind",
+      "feedId": "deepmind",
+      "publishedAt": "2026-06-09T14:10:19.000Z",
+      "category": "大模型",
+      "summary": "来自 Google DeepMind，归类为 大模型。RSS 未提供摘要，建议打开原文核对详情。"
+    },
+    {
+      "id": "https://deepmind.google/blog/powering-the-future-of-robotics-in-europe",
+      "title": "Powering the future of robotics in Europe",
+      "link": "https://deepmind.google/blog/powering-the-future-of-robotics-in-europe/",
+      "source": "Google DeepMind",
+      "feedId": "deepmind",
+      "publishedAt": "2026-06-09T14:02:33.000Z",
+      "category": "研究论文",
+      "summary": "来自 Google DeepMind，归类为 研究论文。RSS 未提供摘要，建议打开原文核对详情。"
+    },
+    {
+      "id": "https://openai.com/index/nextdoor",
+      "title": "How engineers at Nextdoor use Codex to build without limits",
+      "link": "https://openai.com/index/nextdoor",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-09T12:00:00.000Z",
+      "category": "大模型",
+      "summary": "How engineers at Nextdoor use Codex with GPT-5.5 to investigate hard-to-reproduce issues, build across platforms, and focus on product outcomes."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/06/09/1137830/learning-to-lead-in-a-hybrid-human-ai-enterprise",
+      "title": "Learning to lead in a hybrid human-AI enterprise",
+      "link": "https://www.technologyreview.com/2026/06/09/1137830/learning-to-lead-in-a-hybrid-human-ai-enterprise/",
+      "source": "MIT Tech Review AI",
+      "feedId": "mit-tr",
+      "publishedAt": "2026-06-09T10:20:06.000Z",
+      "category": "AI 产品",
+      "summary": "As adoption of AI agents looks set to surge by as much as 300% in the next two years, leadership teams are carefully considering the implications of a hybrid human-AI workforce. Unlike existing enterprise-level automation that relies on manual input, AI agents are capable of autonomously coordinatin..."
+    },
+    {
+      "id": "https://openai.com/index/notion",
+      "title": "What Codex unlocks for Notion",
+      "link": "https://openai.com/index/notion",
+      "source": "OpenAI News",
+      "feedId": "openai",
+      "publishedAt": "2026-06-09T10:00:00.000Z",
+      "category": "大模型",
+      "summary": "How Notion uses Codex to one-shot specs, build AI Voice Input for the web, and multiply engineering power across small teams."
+    },
+    {
+      "id": "https://www.technologyreview.com/2026/06/09/1138582/five-things-you-need-to-know-about-ai",
+      "title": "Five things you need to know about AI",
+      "link": "https://www.technologyreview.com/2026/06/09/1138582/five-things-you-need-to-know-about-ai/",
+      "source": "MIT Tech Review AI",
+      "feedId": "mit-tr",
+      "publishedAt": "2026-06-09T09:16:45.000Z",
+      "category": "研究论文",
+      "summary": "At SXSW London last week I gave a talk called “Five things you need to know about AI,” in which I shared what I think are the biggest themes in AI right now. I pulled a few things from our first AI10 list, an annual guide to the most important trends in this buzzy world,…"
+    }
+  ]
+}
