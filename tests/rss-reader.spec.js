@@ -1,15 +1,13 @@
 const { test, expect } = require('@playwright/test');
 
-test('RSS Reader loads and shows UI', async ({ page }) => {
+test('SignalDesk AI loads and shows the news workspace', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.getByText('RSS Reader')).toBeVisible();
-  await expect(page.getByText('主流媒体')).toBeVisible();
-  await expect(page.getByRole('button', { name: '导入本地 OPML 示例' })).toBeVisible();
+  await expect(page.getByText('SignalDesk AI')).toBeVisible();
+  await expect(page.getByRole('heading', { name: '最近 7 天 AI 新闻信号' })).toBeVisible();
+  await expect(page.getByRole('button', { name: '刷新信号' })).toBeVisible();
 
-  await page.getByRole('button', { name: '导入本地 OPML 示例' }).click();
-  await page.waitForTimeout(1000);
-
-  await expect(page.getByRole('heading', { name: '已导入订阅' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: '时间轴' })).toBeVisible();
+  await expect(page.getByText('Source Health')).toBeVisible();
+  await expect(page.getByText('Category Mix')).toBeVisible();
+  await expect(page.getByText('等待信号输入')).toBeVisible();
 });

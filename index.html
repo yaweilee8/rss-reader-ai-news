@@ -3,175 +3,90 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>RSS Reader</title>
+  <title>SignalDesk AI</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="page">
-    <aside class="sidebar">
-      <div class="brand">
-        <div class="logo">R</div>
+  <main class="shell">
+    <header class="masthead">
+      <a class="brand" href="/" aria-label="SignalDesk AI 首页">
+        <span class="brand-mark"></span>
+        <span>SignalDesk AI</span>
+      </a>
+      <nav class="top-nav" aria-label="页面导航">
+        <a href="#stream">新闻流</a>
+        <a href="#sources">来源状态</a>
+        <a href="#method">方法</a>
+      </nav>
+      <button class="refresh-button" id="refreshButton" type="button">
+        <span class="refresh-icon" aria-hidden="true"></span>
+        刷新信号
+      </button>
+    </header>
+
+    <section class="command-strip" aria-label="聚合状态">
+      <div>
+        <h1>最近 7 天 AI 新闻信号</h1>
+        <p id="rangeText">聚合 OpenAI、Anthropic、DeepMind 与科技媒体 RSS，保留原文链接。</p>
+      </div>
+      <div class="strip-stats">
         <div>
-          <div class="title">RSS Reader</div>
-          <div class="subtitle">简洁、专注、可导入</div>
+          <span id="articleCount">0</span>
+          <small>条新闻</small>
         </div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">主流媒体</div>
-        <ul class="feed-list" id="mainstreamList">
-          <!-- populated by JS -->
-        </ul>
-      </div>
-
-      <div class="section">
-        <div class="section-title">快速导入</div>
-        <button class="ghost" id="loadBundled">导入本地 OPML 示例</button>
-        <p class="hint">默认读取同文件夹的 <span class="mono">hn-popular-blogs-2025.opml</span></p>
-      </div>
-    </aside>
-
-    <main class="content">
-      <header class="topbar">
         <div>
-          <h1>你的订阅中心</h1>
-          <p>导入 OPML，集中管理所有 RSS 源。</p>
+          <span id="sourceCount">6</span>
+          <small>来源</small>
         </div>
-        <div class="actions">
-          <label class="file">
-            <input type="file" id="opmlInput" accept=".opml, .xml" />
-            选择 OPML 文件
-          </label>
-          <button class="primary" id="clearAll">清空导入</button>
+        <div>
+          <span id="healthCount">待刷新</span>
+          <small>状态</small>
         </div>
-      </header>
+      </div>
+    </section>
 
-      <section class="panel">
-        <div class="panel-head">
-          <div>
-            <h2>本周 AI 新闻</h2>
-            <p id="aiNewsMeta">最近 7 天 · 固定 AI RSS 来源</p>
-          </div>
-          <div class="preview-actions">
-            <button class="ghost light" id="refreshAiNews">刷新 AI 新闻</button>
-            <button class="ghost light" id="clearAiNews">清空</button>
-          </div>
+    <section class="workspace">
+      <div class="stream-column" id="stream">
+        <div class="toolbar">
+          <div class="topic-tabs" id="topicTabs" aria-label="新闻分类"></div>
+          <button class="secondary-button" id="clearButton" type="button">清空</button>
         </div>
-        <div class="chip-row" id="aiCategoryFilters" aria-label="AI 新闻分类"></div>
-        <div class="news-list" id="aiNewsList">
-          <div class="empty">
-            <h3>还没有加载 AI 新闻</h3>
-            <p>点击“刷新 AI 新闻”开始聚合最近 7 天的 RSS 内容。</p>
-          </div>
-        </div>
-      </section>
 
-      <section class="panel">
-        <div class="panel-head">
-          <div>
-            <h2>已导入订阅</h2>
-            <p id="count">0 个源</p>
-          </div>
-          <div class="filters">
-            <div class="search">
-              <input type="search" id="searchInput" placeholder="搜索订阅标题或链接" />
-            </div>
-            <select id="categoryFilter" aria-label="筛选分类">
-              <option value="all">全部分类</option>
-            </select>
-            <select id="sortSelect" aria-label="排序方式">
-              <option value="recent">最新导入</option>
-              <option value="az">按标题 A-Z</option>
-              <option value="za">按标题 Z-A</option>
-            </select>
-          </div>
-        </div>
-        <div class="grid" id="importedGrid">
-          <div class="empty" id="emptyState">
-            <h3>还没有导入内容</h3>
-            <p>通过右上角按钮选择 OPML 文件，或使用左侧的示例导入。</p>
-          </div>
-        </div>
-      </section>
+        <div class="status-line" id="statusLine">点击“刷新信号”读取最近 7 天 AI 新闻。</div>
 
-      <section class="panel">
-        <div class="panel-head">
-          <div>
-            <h2>导入说明</h2>
-            <p>OPML 文件保存在本地文件夹即可</p>
+        <section class="lead-panel" id="leadPanel" aria-label="重点新闻">
+          <div class="placeholder">
+            <strong>等待信号输入</strong>
+            <span>刷新后会把最新一条新闻提升到顶部，其余新闻按发布时间排列。</span>
           </div>
-        </div>
-        <div class="steps">
-          <div class="step">
-            <div class="step-index">1</div>
-            <div>
-              <h4>准备文件</h4>
-              <p>将 <span class="mono">.opml</span> 文件放在当前项目文件夹或任意本地位置。</p>
-            </div>
-          </div>
-          <div class="step">
-            <div class="step-index">2</div>
-            <div>
-              <h4>选择导入</h4>
-              <p>点击“选择 OPML 文件”，或使用左侧的示例导入按钮。</p>
-            </div>
-          </div>
-          <div class="step">
-            <div class="step-index">3</div>
-            <div>
-              <h4>统一管理</h4>
-              <p>导入后即可搜索、浏览和整理订阅源列表。</p>
-            </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="panel">
-        <div class="panel-head">
-          <div>
-            <h2>订阅预览</h2>
-            <p id="previewMeta">选择任意订阅查看最新条目</p>
-          </div>
-          <div class="preview-actions">
-            <label class="toggle">
-              <input type="checkbox" id="proxyToggle" checked />
-              使用代理避免跨域
-            </label>
-            <button class="ghost light" id="refreshPreview">刷新</button>
-            <button class="ghost light" id="clearPreview">清空</button>
-          </div>
-        </div>
-        <div class="preview-list" id="previewList">
-          <div class="empty">
-            <h3>还没有选择订阅</h3>
-            <p>在“已导入订阅”中点击预览按钮。</p>
-          </div>
-        </div>
-      </section>
+        <section class="news-stream" id="newsList" aria-label="新闻列表"></section>
+      </div>
 
-      <section class="panel">
-        <div class="panel-head">
-          <div>
-            <h2>时间轴</h2>
-            <p id="timelineMeta">将所有订阅内容汇总在一个时间线上</p>
-          </div>
-          <div class="preview-actions">
-            <button class="ghost light" id="loadTimeline">拉取全部</button>
-            <button class="ghost light" id="clearTimeline">清空</button>
-          </div>
-        </div>
-        <div class="preview-list" id="timelineList">
-          <div class="empty">
-            <h3>时间轴还没有内容</h3>
-            <p>点击“拉取全部”开始加载最新条目。</p>
-          </div>
-        </div>
-      </section>
-    </main>
-  </div>
+      <aside class="insight-rail" id="sources">
+        <div class="signal-art" role="img" aria-label="抽象 AI 信号图"></div>
+
+        <section class="rail-section">
+          <h2>Source Health</h2>
+          <div class="source-list" id="sourceHealth"></div>
+        </section>
+
+        <section class="rail-section">
+          <h2>Category Mix</h2>
+          <div class="mix-list" id="categoryMix"></div>
+        </section>
+
+        <section class="rail-section method" id="method">
+          <h2>Method</h2>
+          <p>摘要来自 RSS 描述。分类由关键词规则生成，保留原文链接用于核对事实。</p>
+        </section>
+      </aside>
+    </section>
+  </main>
 
   <script src="app.js"></script>
 </body>
